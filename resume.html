@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="color-scheme" content="dark">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orly P. Malaluan | Resume</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--bg:#0B1F35;--card:#112B45;--tx:#EAF1F7;--mut:#A9BDD0;--ac:#F5A623;--ac2:#3FB8C9;--ln:#24435F;--on:#0B1F35}
+@media print{:root{--bg:#fff;--card:#fff;--tx:#111;--mut:#444;--ac:#B36B00;--ac2:#0B6F80;--ln:#ccc;--on:#fff}.no{display:none!important}.card,.job{break-inside:avoid}body{font-size:12px}header.top{background:none!important}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Space Grotesk',Cambria,serif;line-height:1.2;margin:0}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header.top{background:radial-gradient(700px 320px at 90% 0,rgba(245,166,35,.16),transparent),linear-gradient(var(--ln) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,var(--ln) 1px,transparent 1px) 0 0/48px 48px,var(--bg);padding:44px 0 36px;border-bottom:1px solid var(--ln)}
+.eb{font:700 12px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ac)}
+h1{font-size:clamp(32px,6vw,52px);margin:8px 0}.role{font:700 clamp(15px,2.2vw,19px) 'Space Grotesk',sans-serif;color:var(--ac2)}
+.ct{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;color:var(--mut);font-size:14px}.ct a{color:var(--tx);text-decoration:none}.ct a:hover{color:var(--ac)}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;font:600 15px Inter,sans-serif;text-decoration:none;margin:18px 10px 0 0;border:2px solid var(--ac);color:var(--ac);background:none;cursor:pointer}
+.btn.p{background:var(--ac);color:var(--on)}
+section{padding:34px 0 0}h2{font-size:22px;color:var(--ac);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--ln)}
+.chips span{display:inline-block;border:1px solid var(--ac2);color:var(--ac2);border-radius:20px;padding:3px 13px;margin:4px 6px 4px 0;font-size:14px;font-weight:600}
+.job{position:relative;margin:0 0 26px;padding-left:24px;border-left:2px solid var(--ln)}
+.job::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ac)}
+.job h3{font-size:18px}.job .co{color:var(--ac2);font-weight:600}.job .dt{color:var(--mut);font-size:14px}.job ul{margin:8px 0 0;padding-left:20px}.job li{margin:4px 0}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:20px;margin-bottom:14px}
+footer{margin-top:44px;border-top:1px solid var(--ln);padding:22px 0;text-align:center;color:var(--mut);font-size:14px}
+</style></head><body>
+<header class="top"><div class="w">
+<div class="eb">Resume</div><h1>Orly P. Malaluan</h1>
+<div class="role">Registered Mechanical Engineer | Mechanical Design &amp; Application Engineering</div>
+<div class="ct"><span>Rosario, Batangas, Philippines</span><a href="mailto:malaluanorly@gmail.com">malaluanorly@gmail.com</a><a href="tel:+639434652575">+63 943 465 2575</a><a href="tel:+639774681179">+63 977 468 1179</a><a href="tel:+6589616385">+65 89616385</a></div>
+<div class="no"><a class="btn p" href="Orly_Malaluan_Resume.pdf" download>Download PDF</a><button class="btn" onclick="print()">Print</button><a class="btn" href="index.html">Back to portfolio</a></div>
+</div></header>
+<main class="w">
+<section><h2>Professional Summary</h2><p>Registered Mechanical Engineer with experience in mechanical design, application engineering, and manufacturing support. Skilled in 3D modelling and 2D detailing, IC socket and contactor design, jigs and fixtures, reverse engineering, and CNC programming/machining. Experienced in coordinating with customers, production, quality, sales, and engineering teams.</p></section>
+<section><h2>Core Skills</h2><div class="chips" id="sk"></div></section>
+<section><h2>Professional Experience</h2><div id="jobs"></div></section>
+<section><h2>Education &amp; Credentials</h2>
+<div class="card"><h3 style="font-size:18px">B.S. Mechanical Engineering</h3><div><span style="color:var(--ac2);font-weight:600">Westmead International School</span>, Batangas City</div><div class="dt" style="color:var(--mut);font-size:14px">Jun 2007–Apr 2012</div>
+<ul style="margin:10px 0 0;padding-left:20px"><li>Registered Mechanical Engineer, Professional Regulation Commission (PRC) – Sep 2012</li><li>Technical/vocational training: CNC Turn Programming and Operation; Quality Control Engineering and Inspection (TESDA IV-A)</li><li>CohuPH Engineers Training, CohuDE – Kolbermoor, Germany (Nov–Dec 2019)</li></ul></div></section>
+</main>
+<footer class="no">Orly P. Malaluan | <a href="index.html" style="color:var(--ac)">View my portfolio</a></footer>
+<script>
+document.getElementById('sk').innerHTML=['Mechanical design, 3D modelling & 2D detailing','SolidWorks, AutoCAD & CATIA V5','IC socket, contactor, jig & fixture design','Reverse engineering & engineering change orders','CNC programming (Okuma OSP, Fanuc, TOSNUC)','Machining processes, GD&T & manufacturing support','Bill of materials (BOM) & technical documentation','Microsoft Word, Excel & PowerPoint'].map(t=>`<span>${t}</span>`).join('');
+document.getElementById('jobs').innerHTML=[
+['Application Designer – Socket Design','Nov 2025–Present','Jade Micron Pte Ltd','Singapore',['Design IC sockets, jigs, and related components; prepare 2D assembly and part drawings for manufacturing.','Perform product and component reverse engineering; provide technical support to sales and customers.','Coordinate with production and quality teams on manufacturing processes and product requirements.']],
+['Design Engineer II / Lead – ISG Contactor Engineering','Nov 2018–Nov 2025','Cohu Philippines (formerly Delta Design)','Laguna, Philippines',['Led and supported design, development, documentation, manufacturing, testing, and application of contactors and associated hardware.','Reviewed design work and recommended improvements; supported and trained less-experienced design engineers.','Worked with customers, suppliers, sales, customer service, and cross-functional teams; generated engineering change orders and BOMs.']],
+['Mechanical Design Engineer – Galley (HOV)','Nov 2017–Nov 2018','Rockwell Collins (formerly B/E Aerospace)','Batangas, Philippines',['Created 3D concepts and detailed, assembly, and installation drawings for aircraft galley systems.','Designed galley chilling systems to applicable design handbook requirements and supported related systems and structures.','Performed 3D interference checks and coordinated with engineering and manufacturing teams to resolve design and installation issues.']],
+['Design Machining Engineer (Assistant Team Leader)','Mar 2013–Apr 2017','Citizen Machinery Philippines Inc. (formerly Miyano Philippines)','Batangas, Philippines',['Planned machining operations from 2D drawings; applied machining parameters, tooling, equipment knowledge, and GD&T.','Prepared CNC cutter paths and programs; designed jigs and fixtures and produced 2D/3D drawings for prototype fabrication.']],
+['Engineer – Machinery & Tooling Section','Nov 2012–Mar 2013','Nidec Precision Philippines Corporation','Laguna, Philippines',['Scheduled monthly production for technicians and operators, monitored deadlines, and addressed schedule backlogs.','Supported machine safety and condition; operated CNC and wire-cut machines.']]
+].map(j=>`<div class="job"><h3>${j[0]}</h3><div class="co">${j[2]} <span class="dt">| ${j[3]}</span></div><div class="dt">${j[1]}</div><ul>${j[4].map(b=>`<li>${b}</li>`).join('')}</ul></div>`).join('');
+</script></body></html>
